@@ -104,8 +104,8 @@ Tôi định hướng phát triển chuyên sâu về SEO và Organic Growth, t�
       </a>
     </td>
     <td width="66%" valign="middle">
-      <b><a href="https://2sflow.com/">2SFlow</a></b> <i>(2026 — Hiện tại)</i> — <b>Creator &amp; Developer</b>
-      <p>Tự phát triển và vận hành nền tảng quản lý mạng xã hội đa kênh: quản lý nhiều tài khoản, tạo nội dung bằng AI, lên lịch đăng bài và phân tích hiệu suất tập trung.</p>
+      <b><a href="https://2sflow.com/">2SFlow</a></b> <i>(2026 — Hiện tại)</i> — <b>Product Builder</b>
+      <p>Xây dựng và vận hành nền tảng quản lý mạng xã hội đa kênh: quản trị nhiều tài khoản, sáng tạo nội dung bằng AI, lên lịch đăng bài và phân tích hiệu suất tập trung.</p>
       <a href="https://2sflow.com/"><img src="https://img.shields.io/badge/Website-2sflow.com-2563EB?style=flat-square" alt="2SFlow Website"/></a>
     </td>
   </tr>
@@ -116,8 +116,8 @@ Tôi định hướng phát triển chuyên sâu về SEO và Organic Growth, t�
       </a>
     </td>
     <td width="66%" valign="middle">
-      <b><a href="https://kcloud.2sdigital.asia/">KCloud</a></b> <i>(2026 — Hiện tại)</i> — <b>Creator &amp; Developer</b>
-      <p>Tự phát triển nền tảng hợp nhất và quản trị đa tài khoản Google Drive trên một màn hình, cho phép kéo thả luân chuyển dữ liệu trực tiếp không cần tải về máy, bảo mật qua Google OAuth 2.0.</p>
+      <b><a href="https://kcloud.2sdigital.asia/">KCloud</a></b> <i>(2026 — Hiện tại)</i> — <b>Product Builder</b>
+      <p>Thiết kế và triển khai nền tảng hợp nhất đa tài khoản Google Drive trên một màn hình, hỗ trợ kéo thả luân chuyển dữ liệu trực tiếp không cần tải về máy, bảo mật qua Google OAuth 2.0.</p>
       <a href="https://kcloud.2sdigital.asia/"><img src="https://img.shields.io/badge/Website-kcloud.2sdigital.asia-0EA5E9?style=flat-square" alt="KCloud Website"/></a>
     </td>
   </tr>
@@ -128,8 +128,8 @@ Tôi định hướng phát triển chuyên sâu về SEO và Organic Growth, t�
       </a>
     </td>
     <td width="66%" valign="middle">
-      <b><a href="https://2serp.2sdigital.asia/">2SERP</a></b> <i>(2026 — Hiện tại)</i> — <b>Creator &amp; Developer</b>
-      <p>Tự phát triển Chrome Extension hỗ trợ SEO: kiểm tra thứ hạng từ khóa Google Top 100, tra cứu lượt tìm kiếm Google Ads và audit SEO On-page miễn phí ngay trên trình duyệt.</p>
+      <b><a href="https://2serp.2sdigital.asia/">2SERP</a></b> <i>(2026 — Hiện tại)</i> — <b>Product Builder</b>
+      <p>Phát triển Chrome Extension hỗ trợ SEO: kiểm tra thứ hạng từ khóa Google Top 100, tra cứu lượt tìm kiếm Google Ads và audit SEO On-page miễn phí ngay trên trình duyệt.</p>
       <a href="https://2serp.2sdigital.asia/"><img src="https://img.shields.io/badge/Website-2SERP-059669?style=flat-square" alt="2SERP Website"/></a>
       <a href="https://chromewebstore.google.com/detail/2serp-%E2%80%93-seo-audit-google/mfilkokbbfpkmmkmgffobahiilpojiab"><img src="https://img.shields.io/badge/Chrome_Web_Store-Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome Web Store"/></a>
     </td>
