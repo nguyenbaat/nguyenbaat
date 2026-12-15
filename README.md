@@ -112,7 +112,7 @@ Tôi định hướng phát triển chuyên sâu về SEO và Organic Growth, t�
   <tr>
     <td width="34%" align="center" valign="middle">
       <a href="https://kcloud.2sdigital.asia/">
-        <img src="https://kcloud.2sdigital.asia/images/kcloud-storage-transfer.png" alt="KCloud Demo" width="260"/>
+        <img src="./assets/kcloud-demo.png" alt="KCloud Demo" width="220"/>
       </a>
     </td>
     <td width="66%" valign="middle">
@@ -124,7 +124,7 @@ Tôi định hướng phát triển chuyên sâu về SEO và Organic Growth, t�
   <tr>
     <td width="34%" align="center" valign="middle">
       <a href="https://2serp.2sdigital.asia/">
-        <img src="https://2serp.2sdigital.asia/assets/illustrations/seo-overview-wide.webp" alt="2SERP Demo" width="260"/>
+        <img src="./assets/2serp-demo.jpg" alt="2SERP Demo" width="260"/>
       </a>
     </td>
     <td width="66%" valign="middle">
