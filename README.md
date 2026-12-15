@@ -99,6 +99,15 @@ Tôi định hướng phát triển chuyên sâu về SEO và Organic Growth, t�
 - **[Milingo](https://milingo.vn/)** *(03/2026 — Hiện tại)* — **Digital Marketing & Growth**  
   *Phát triển và triển khai chiến lược Digital Marketing, SEO & tăng trưởng người dùng cho **Milingo - Ứng Dụng Học Ngoại Ngữ Qua Camera Tích Hợp AI**.*
 
+- **[2SFlow](https://2sflow.com/)** *(2026 — Hiện tại)* — **Creator & Developer**  
+  *Tự phát triển và vận hành nền tảng quản lý mạng xã hội đa kênh, hỗ trợ quản lý nhiều tài khoản, tạo nội dung bằng AI, lên lịch đăng bài và phân tích hiệu suất tập trung.*
+
+- **[KCloud](https://kcloud.2sdigital.asia/)** *(2026 — Hiện tại)* — **Creator & Developer**  
+  *Tự phát triển nền tảng hợp nhất và quản trị đa tài khoản Google Drive trên một màn hình, cho phép kéo thả luân chuyển dữ liệu trực tiếp không cần tải về máy, bảo mật qua Google OAuth 2.0.*
+
+- **[2SERP](https://2serp.2sdigital.asia/)** *(2026 — Hiện tại)* — **Creator & Developer**  
+  *Tự phát triển [Chrome Extension](https://chromewebstore.google.com/detail/2serp-%E2%80%93-seo-audit-google/mfilkokbbfpkmmkmgffobahiilpojiab) hỗ trợ SEO: kiểm tra thứ hạng từ khóa Google Top 100, tra cứu lượt tìm kiếm Google Ads và audit SEO On-page miễn phí ngay trên trình duyệt.*
+
 - **[Site2S](https://site2s.com/)** *(09/2024 — Hiện tại)* — **Co-founder & Manager**  
   *Xây dựng và vận hành nền tảng rút gọn link kiếm tiền, phục vụ hơn 2.000 người dùng thường xuyên và hàng trăm ngàn lượt truy cập mỗi tháng.*
 
