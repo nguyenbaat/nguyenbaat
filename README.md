@@ -96,17 +96,44 @@ Tôi định hướng phát triển chuyên sâu về SEO và Organic Growth, t�
 
 ### Lộ trình kinh nghiệm (Work Experience)
 
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://2sflow.com/">
+        <img src="https://2sflow.com/og-2sflow.jpg" alt="2SFlow Demo" width="100%"/>
+      </a>
+      <br/><br/>
+      <b><a href="https://2sflow.com/">2SFlow</a></b><br/>
+      <sub><i>2026 — Hiện tại • Creator &amp; Developer</i></sub>
+      <p>Tự phát triển và vận hành nền tảng quản lý mạng xã hội đa kênh: quản lý nhiều tài khoản, tạo nội dung bằng AI, lên lịch đăng bài và phân tích hiệu suất tập trung.</p>
+      <a href="https://2sflow.com/"><img src="https://img.shields.io/badge/Website-2sflow.com-2563EB?style=flat-square" alt="2SFlow Website"/></a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://kcloud.2sdigital.asia/">
+        <img src="https://kcloud.2sdigital.asia/images/og-kcloud.png" alt="KCloud Demo" width="100%"/>
+      </a>
+      <br/><br/>
+      <b><a href="https://kcloud.2sdigital.asia/">KCloud</a></b><br/>
+      <sub><i>2026 — Hiện tại • Creator &amp; Developer</i></sub>
+      <p>Tự phát triển nền tảng hợp nhất và quản trị đa tài khoản Google Drive trên một màn hình, kéo thả luân chuyển dữ liệu trực tiếp không cần tải về máy, bảo mật Google OAuth 2.0.</p>
+      <a href="https://kcloud.2sdigital.asia/"><img src="https://img.shields.io/badge/Website-kcloud.2sdigital.asia-0EA5E9?style=flat-square" alt="KCloud Website"/></a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://2serp.2sdigital.asia/">
+        <img src="https://2serp.2sdigital.asia/assets/illustrations/seo-overview-wide.webp" alt="2SERP Demo" width="100%"/>
+      </a>
+      <br/><br/>
+      <b><a href="https://2serp.2sdigital.asia/">2SERP</a></b><br/>
+      <sub><i>2026 — Hiện tại • Creator &amp; Developer</i></sub>
+      <p>Tự phát triển Chrome Extension hỗ trợ SEO: kiểm tra thứ hạng từ khóa Google Top 100, tra cứu lượt tìm kiếm Google Ads và audit SEO On-page miễn phí ngay trên trình duyệt.</p>
+      <a href="https://2serp.2sdigital.asia/"><img src="https://img.shields.io/badge/Website-2SERP-059669?style=flat-square" alt="2SERP Website"/></a>
+      <a href="https://chromewebstore.google.com/detail/2serp-%E2%80%93-seo-audit-google/mfilkokbbfpkmmkmgffobahiilpojiab"><img src="https://img.shields.io/badge/Chrome_Web_Store-Install-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome Web Store"/></a>
+    </td>
+  </tr>
+</table>
+
 - **[Milingo](https://milingo.vn/)** *(03/2026 — Hiện tại)* — **Digital Marketing & Growth**  
   *Phát triển và triển khai chiến lược Digital Marketing, SEO & tăng trưởng người dùng cho **Milingo - Ứng Dụng Học Ngoại Ngữ Qua Camera Tích Hợp AI**.*
-
-- **[2SFlow](https://2sflow.com/)** *(2026 — Hiện tại)* — **Creator & Developer**  
-  *Tự phát triển và vận hành nền tảng quản lý mạng xã hội đa kênh, hỗ trợ quản lý nhiều tài khoản, tạo nội dung bằng AI, lên lịch đăng bài và phân tích hiệu suất tập trung.*
-
-- **[KCloud](https://kcloud.2sdigital.asia/)** *(2026 — Hiện tại)* — **Creator & Developer**  
-  *Tự phát triển nền tảng hợp nhất và quản trị đa tài khoản Google Drive trên một màn hình, cho phép kéo thả luân chuyển dữ liệu trực tiếp không cần tải về máy, bảo mật qua Google OAuth 2.0.*
-
-- **[2SERP](https://2serp.2sdigital.asia/)** *(2026 — Hiện tại)* — **Creator & Developer**  
-  *Tự phát triển [Chrome Extension](https://chromewebstore.google.com/detail/2serp-%E2%80%93-seo-audit-google/mfilkokbbfpkmmkmgffobahiilpojiab) hỗ trợ SEO: kiểm tra thứ hạng từ khóa Google Top 100, tra cứu lượt tìm kiếm Google Ads và audit SEO On-page miễn phí ngay trên trình duyệt.*
 
 - **[Site2S](https://site2s.com/)** *(09/2024 — Hiện tại)* — **Co-founder & Manager**  
   *Xây dựng và vận hành nền tảng rút gọn link kiếm tiền, phục vụ hơn 2.000 người dùng thường xuyên và hàng trăm ngàn lượt truy cập mỗi tháng.*
